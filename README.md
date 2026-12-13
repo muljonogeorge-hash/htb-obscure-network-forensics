@@ -287,33 +287,31 @@ Place the screenshots in an `evidence/` directory in this repository.
 | 7 | `07-keepass-open.png` | Successfully opened KeePass database |
 | 8 | `08-flag.png` | Recovered HTB challenge flag |
 
-To display the screenshots directly in this README, add these lines after uploading the images:
+## Evidence and Screenshots
 
-```markdown
-### Evidence 1 — Suspicious HTTP POST Requests
-![Wireshark POST requests](evidence/01-wireshark-post.png)
+### 1. Suspicious HTTP POST Requests
+![POST Requests](evidence/01-wireshark-post.png)
 
-### Evidence 2 — Command Execution as www-data
-![Decoded id output](evidence/02-command-id.png)
+### 2. Web Shell Execution Context
+![ID Command](evidence/02-command-id.png)
 
-### Evidence 3 — Discovery of the KeePass Database
-![KeePass discovery](evidence/03-discover-keepass.png)
+### 3. KeePass Database Discovery
+![Database Discovery](evidence/03-discover-keepass.png)
 
-### Evidence 4 — Encoded HTTP Response
-![HTTP response](evidence/04-http-response.png)
+### 4. Database Exfiltration
+![HTTP Response](evidence/04-http-response.png)
 
-### Evidence 5 — Extracted KDBX Database
-![KDBX verification](evidence/05-extract-database.png)
+### 5. Extracted Database
+![Extracted Database](evidence/05-extract-database.png)
 
-### Evidence 6 — Password Recovery
-![John the Ripper result](evidence/06-john-cracked.png)
+### 6. Password Cracking
+![John the Ripper](evidence/06-john-cracked.png)
 
-### Evidence 7 — KeePassXC Database
-![KeePassXC opened](evidence/07-keepass-open.png)
+### 7. KeePass Database Opened
+![KeePass Open](evidence/07-keepass-open.png)
 
-### Evidence 8 — Recovered Flag
-![Recovered flag](evidence/08-flag.png)
-```
+### 8. Retrieved Flag
+![Flag](evidence/08-flag.png)
 
 ## 9. Security Impact
 
