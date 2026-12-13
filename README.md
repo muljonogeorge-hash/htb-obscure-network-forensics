@@ -284,7 +284,7 @@ Place the screenshots in an `evidence/` directory in this repository.
 | 4 | `04-http-response.png` | HTTP response containing encoded database output |
 | 5 | `05-extract-database.png` | Verification of the extracted KDBX file |
 | 6 | `06-john-cracked.png` | John the Ripper recovering the master password |
-| 7 | `07-keepass-open.png` | Successfully opened KeePass database |
+| 7 | `07-keepas-open.png` | Successfully opened KeePass database |
 | 8 | `08-flag.png` | Recovered HTB challenge flag |
 
 ## Evidence and Screenshots
